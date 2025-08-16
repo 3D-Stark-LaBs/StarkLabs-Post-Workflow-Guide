@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stark Labs - دليل رفع المنشورات</title>
+          <link rel="icon" type="image/png" href="logo.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+        }
+        /* Custom scrollbar for a better dark mode experience */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a202c; /* A darker gray */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #f97316; /* Orange accent */
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #fb923c;
+        }
+        .step-content {
+            display: none;
+        }
+        .step.active .step-content {
+            display: block;
+        }
+        .step.completed .step-header {
+            border-right-color: #22c55e; /* Green for completed */
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <div class="container mx-auto p-4 md:p-8 max-w-4xl">
+
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <!-- Icon -->
+            <img class="w-28 h-28 mx-auto mb-4 text-orange-500 rounded-full" src="logo.png" alt="">
+            <h1 class="text-4xl font-bold text-white">
+                <span class="text-orange-500">Stark</span><span class="text-blue-400">LaBs</span>
+            </h1>
+            <p class="text-xl text-gray-400 mt-2">خارطة الطريق التفاعلية لرفع المنشورات</p>
+        </header>
+
+        <!-- Steps Container -->
+        <div id="steps-container" class="space-y-4">
+
+            <!-- Step 1: Get Model & Images -->
+            <div id="step-1" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-orange-500">
+                    <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-orange-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">1</div>
+                        <h2 class="text-xl font-semibold">الحصول على المجسم والصور</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">أولاً، نحتاج إلى العثور على مجسم ثلاثي الأبعاد مميز وتحميل ملفاته وصوره.</p>
+                    <ul class="list-disc list-inside space-y-3 mb-4">
+                        <li>اذهب إلى أحد مواقع المجسمات ثلاثية الأبعاد التالية:
+                            <div class="flex flex-wrap gap-2 my-2">
+                                <a href="https://www.printables.com/model" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors">Printables</a>
+                                <a href="https://www.thingiverse.com/" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors">Thingiverse</a>
+                                <a href="https://cults3d.com/" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors">Cults3D</a>
+                            </div>
+                        </li>
+                        <li>اختر مجسماً رائعاً أو ذا وظيفة جيدة.</li>
+                        <li>قم بتحميل ملف الـ <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">.stl</code> الخاص بالمجسم.</li>
+                        <li>قم بتنزيل <strong>5 صور</strong> للمجسم وقم بتسميتها بالتسلسل: <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">1.jpg</code>, <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">2.jpg</code>, ..., <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">5.jpg</code>.</li>
+                    </ul>
+                    <div class="bg-blue-900/50 border-r-4 border-blue-400 p-4 rounded-lg">
+                        <h4 class="font-bold text-blue-300 mb-2">💡 نصيحة هامة:</h4>
+                        <p class="text-sm">في حال عدم وجود 5 صور، افتح ملف الـ <code class="bg-gray-700 text-orange-400 px-1 rounded">.stl</code> على برنامج السلايسر (مثل OrcaSlicer) وخذ لقطات شاشة (Screenshots) من زوايا مختلفة، أو يمكنك تكرار إحدى الصور الرئيسية وتغيير اسمها (مثلاً، اجعل نسخة من <code class="bg-gray-700 text-orange-400 px-1 rounded">1.jpg</code> باسم <code class="bg-gray-700 text-orange-400 px-1 rounded">5.jpg</code>).</p>
+                    </div>
+                    <button class="complete-btn mt-4 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+
+            <!-- Step 2: Slicer Settings -->
+            <div id="step-2" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">2</div>
+                        <h2 class="text-xl font-semibold">إعدادات الطباعة (Slicer)</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">الآن، سنقوم بضبط إعدادات الطباعة للحصول على أفضل جودة وتكلفة.</p>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-bold text-orange-400">1. ارتفاع الطبقة (Layer Height):</h4>
+                            <ul class="list-disc list-inside text-gray-300 mt-2">
+                                <li><strong>للتفاصيل الدقيقة:</strong> قلل الارتفاع إلى <code class="bg-gray-700 px-2 py-1 rounded">0.12mm</code>.</li>
+                                <li><strong>للتفاصيل العادية:</strong> اتركه على <code class="bg-gray-700 px-2 py-1 rounded">0.2mm</code> (الوضع الافتراضي).</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-orange-400">2. الملء الداخلي (Infill):</h4>
+                            <ul class="list-disc list-inside text-gray-300 mt-2">
+                                <li><strong>قطع ديكورية (لا تتحمل وزن):</strong> <code class="bg-gray-700 px-2 py-1 rounded">7% - 15%</code>.</li>
+                                <li><strong>قطع وظيفية (تتحمل وزن):</strong> <code class="bg-gray-700 px-2 py-1 rounded">15% - 35%</code>.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-orange-400">3. الدعامات (Supports):</h4>
+                            <p class="text-gray-300 mt-2">اختر نوع الدعامات المناسب للمجسم:</p>
+                             <ul class="list-disc list-inside text-gray-300 mt-2">
+                                <li><strong>دعامات شجرية (Tree Supports):</strong> للأشكال العضوية والمعقدة.</li>
+                                <li><strong>دعامات عادية (Normal Supports):</strong> للأشكال الهندسية البسيطة.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button class="complete-btn mt-6 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+
+            <!-- Step 3: Cost Calculation -->
+            <div id="step-3" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">3</div>
+                        <h2 class="text-xl font-semibold">حساب التكلفة</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">بعد ضبط الإعدادات، قم بعمل <span class="font-bold text-orange-400">"Preview"</span> في السلايسر وسجل البيانات التالية:</p>
+                    <ul class="list-disc list-inside space-y-2 mb-4">
+                        <li><strong>وزن النموذج (بالجرام)</strong></li>
+                        <li><strong>زمن طباعة النموذج (بالساعات)</strong></li>
+                    </ul>
+                    <p class="mb-4">بعد ذلك، اذهب إلى الآلة الحاسبة الخاصة بـ Stark Labs وأدخل البيانات:</p>
+                    <a href="https://3d-stark-labs.github.io/Stark-LaBs-Calc/" target="_blank" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors mb-4">الذهاب إلى حاسبة التكلفة</a>
+                     <div class="bg-blue-900/50 border-r-4 border-blue-400 p-4 rounded-lg">
+                        <h4 class="font-bold text-blue-300 mb-2">⚠️ ملاحظات هامة:</h4>
+                        <ul class="list-disc list-inside text-sm space-y-2">
+                           <li>أضف <code class="bg-gray-700 px-1 rounded">2-3 جرامات</code> على الوزن لحساب الهدر (Waste).</li>
+                           <li>إذا كان التصميم من المواقع الجاهزة، لا تقم بإضافة سعر للمصمم.</li>
+                           <li>الآلة الحاسبة ستعطيك السعر النهائي للعميل.</li>
+                        </ul>
+                    </div>
+                    <button class="complete-btn mt-6 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+            
+            <!-- Step 4: Generate JSON -->
+            <div id="step-4" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">4</div>
+                        <h2 class="text-xl font-semibold">إنشاء ملف JSON</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">هذه الخطوة لإنشاء البيانات التي ستظهر في الموقع. اذهب إلى أداة إنشاء JSON الخاصة بنا:</p>
+                    <a href="https://3d-stark-labs.github.io/starklabs-project-json-panel/" target="_blank" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg transition-colors mb-4">الذهاب إلى أداة إنشاء JSON</a>
+                    <p class="mb-2">وقم بتعبئة الحقول التالية:</p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-300">
+                        <li><strong>اسم المجلد (Folder Name):</strong> استخدم تنسيق <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">Post-num</code> (مثال: Post-123).</li>
+                        <li><strong>اسم النموذج:</strong> من الموقع الأصلي.</li>
+                        <li><strong>دقة الطباعة:</strong> (مثلاً 0.12mm).</li>
+                        <li><strong>سعر الطباعة:</strong> من الحاسبة.</li>
+                        <li><strong>وزن الطباعة:</strong> من السلايسر.</li>
+                        <li><strong>الوصف:</strong> أضف أبعاد المجسم والألوان المتاحة.</li>
+                        <li><strong>رابط الموقع:</strong> رابط صفحة المجسم الأصلية.</li>
+                        <li><strong>عدد اللايكات:</strong> رقم عشوائي بين 10 و 40.</li>
+                    </ul>
+                    <p class="mt-4">بعد التعبئة، اضغط على <strong>"Generate JSON"</strong> وانسخ الكود الناتج.</p>
+                    <button class="complete-btn mt-6 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+
+            <!-- Step 5: GitHub Images Upload -->
+            <div id="step-5" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">5</div>
+                        <h2 class="text-xl font-semibold">GitHub: رفع الصور</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">حان وقت رفع الصور إلى مستودع الموقع على GitHub.</p>
+                     <a href="https://github.com/3D-Stark-LaBs/3D.starkLaBs/tree/main/gallery" target="_blank" class="block text-center bg-gray-900 hover:bg-black text-white font-bold py-2 px-4 rounded-lg transition-colors mb-4 flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <span>الذهاب إلى مجلد Gallery</span>
+                    </a>
+                    <ol class="list-decimal list-inside space-y-2">
+                        <li>أنشئ مجلداً جديداً بنفس الاسم الذي استخدمته في ملف JSON (مثال: <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">Post-123</code>).</li>
+                        <li>ادخل إلى المجلد الجديد وارفع الصور الخمسة (<code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">1.jpg</code> إلى <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">5.jpg</code>).</li>
+                        <li>قم بحفظ التغييرات (Commit changes).</li>
+                    </ol>
+                    <button class="complete-btn mt-6 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+
+            <!-- Step 6: GitHub JSON Update -->
+            <div id="step-6" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">6</div>
+                        <h2 class="text-xl font-semibold">GitHub: تحديث ملف JSON</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="mb-4">الخطوة الأخيرة في GitHub، وهي إضافة بيانات البوست الجديد إلى الموقع.</p>
+                     <a href="https://github.com/3D-Stark-LaBs/3D.starkLaBs/blob/main/gallery.json" target="_blank" class="block text-center bg-gray-900 hover:bg-black text-white font-bold py-2 px-4 rounded-lg transition-colors mb-4 flex items-center justify-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.91 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <span>الذهاب إلى ملف gallery.json</span>
+                    </a>
+                    <ol class="list-decimal list-inside space-y-3">
+                        <li>افتح الملف للتعديل (Edit).</li>
+                        <li>انزل إلى آخر الملف.</li>
+                        <li>ضع فاصلة <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">,</code> بعد آخر قوس <code class="bg-gray-700 text-orange-400 px-2 py-1 rounded">}</code> موجود.</li>
+                        <li>اضغط Enter لإنشاء سطر جديد.</li>
+                        <li>الصق كود الـ JSON الذي نسخته من أداة الإنشاء.</li>
+                        <li>قم بحفظ التغييرات (Commit changes).</li>
+                    </ol>
+                     <div class="bg-blue-900/50 border-r-4 border-blue-400 p-4 rounded-lg mt-4">
+                        <h4 class="font-bold text-blue-300 mb-2">🔍 مثال توضيحي:</h4>
+                        <pre class="bg-gray-900 p-3 rounded text-sm text-left" dir="ltr"><code>
+  ...
+  },
+  {
+    "folder": "Post-122",
+    "name": "Old Post",
+    ...
+  }<span class="text-orange-400 font-bold text-lg">,</span> <span class="text-gray-500">&lt;-- أضف الفاصلة هنا</span>
+  <span class="text-green-400">&lt;-- الصق الكود الجديد هنا --&gt;</span>
+]
+                        </code></pre>
+                    </div>
+                    <button class="complete-btn mt-6 bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg transition-colors w-full">إكمال الخطوة</button>
+                </div>
+            </div>
+
+             <!-- Step 7: Final Review -->
+            <div id="step-7" class="step bg-gray-800 rounded-lg shadow-lg overflow-hidden transition-all duration-300">
+                <div class="step-header flex justify-between items-center p-5 cursor-pointer border-r-4 border-gray-500">
+                     <div class="flex items-center space-x-4 space-x-reverse">
+                        <div class="bg-gray-500 text-white rounded-full w-8 h-8 flex items-center justify-center font-bold">7</div>
+                        <h2 class="text-xl font-semibold">المراجعة النهائية والنشر</h2>
+                    </div>
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                </div>
+                <div class="step-content p-6 border-t border-gray-700">
+                    <p class="text-center text-lg mb-4">🎉 أحسنت! لقد أتممت جميع الخطوات بنجاح. 🎉</p>
+                    <p class="mb-4">الآن، كل ما عليك فعله هو الانتظار من <strong>3 إلى 5 دقائق</strong> حتى يتم إعادة نشر الموقع تلقائياً بالتحديثات الجديدة.</p>
+                    <p class="mb-4">بعد انتهاء الوقت، يمكنك زيارة الموقع لرؤية المنشور الجديد الذي أضفته.</p>
+                    <a href="https://3d-stark-labs.github.io/3D.starkLaBs/" target="_blank" class="block text-center bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-4 rounded-lg transition-colors text-lg">الذهاب إلى الموقع ورؤية التغيير</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <footer class="text-center mt-10 text-gray-500">
+            <p>&copy; 2024 Stark Labs. جميع الحقوق محفوظة.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const stepsContainer = document.getElementById('steps-container');
+            const steps = Array.from(stepsContainer.querySelectorAll('.step'));
+            let activeStepIndex = 0;
+
+            function setActiveStep(index) {
+                steps.forEach((step, i) => {
+                    const header = step.querySelector('.step-header');
+                    const icon = header.querySelector('svg');
+                    
+                    if (i === index) {
+                        step.classList.add('active');
+                        icon.style.transform = 'rotate(180deg)';
+                    } else {
+                        step.classList.remove('active');
+                        icon.style.transform = 'rotate(0deg)';
+                    }
+                });
+                activeStepIndex = index;
+            }
+
+            steps.forEach((step, index) => {
+                const header = step.querySelector('.step-header');
+                const completeBtn = step.querySelector('.complete-btn');
+
+                header.addEventListener('click', () => {
+                    if (step.classList.contains('active')) {
+                        // If it's already active, deactivate it (collapse)
+                        step.classList.remove('active');
+                        header.querySelector('svg').style.transform = 'rotate(0deg)';
+                    } else {
+                        // Otherwise, set it as the active step
+                        setActiveStep(index);
+                    }
+                });
+
+                if (completeBtn) {
+                    completeBtn.addEventListener('click', (e) => {
+                        e.stopPropagation(); // Prevent header click event
+                        
+                        const header = step.querySelector('.step-header');
+                        const headerContent = header.querySelector('.flex.items-center');
+                        const stepNumberDiv = header.querySelector('.font-bold');
+
+                        step.classList.add('completed');
+                        header.classList.remove('border-orange-500', 'border-gray-500');
+                        header.classList.add('border-green-500');
+                        stepNumberDiv.classList.remove('bg-orange-500', 'bg-gray-500');
+                        stepNumberDiv.classList.add('bg-green-500');
+
+                        // Automatically open the next step
+                        const nextStepIndex = index + 1;
+                        if (nextStepIndex < steps.length) {
+                            setActiveStep(nextStepIndex);
+                            const nextStepHeader = steps[nextStepIndex].querySelector('.step-header');
+                            const nextStepNumberDiv = nextStepHeader.querySelector('.font-bold');
+                            nextStepHeader.classList.remove('border-gray-500');
+                            nextStepHeader.classList.add('border-orange-500');
+                            nextStepNumberDiv.classList.remove('bg-gray-500');
+                            nextStepNumberDiv.classList.add('bg-orange-500');
+                        } else {
+                            // If it's the last step, just collapse it
+                             step.classList.remove('active');
+                             header.querySelector('svg').style.transform = 'rotate(0deg)';
+                        }
+                    });
+                }
+            });
+
+            // Initially open the first step
+            setActiveStep(0);
+        });
+    </script>
+</body>
+</html>
